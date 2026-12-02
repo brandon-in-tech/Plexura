@@ -66,19 +66,21 @@ export default function Navbar({
     setTimeout(() => tryScroll(), 120);
   };
 
-  const goToHomeSection = (sectionId) => {
+  const isRegularClick = (event) =>
+    event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
+
+  const goToHomeSection = (sectionId, event) => {
+    if (!isRegularClick(event)) return;
+    event.preventDefault();
     closeMobileMenu();
-
-    if (location.pathname !== '/') {
-      navigate('/');
-      scrollToSection(sectionId);
-      return;
-    }
-
+    const target = sectionId === 'home' ? '/' : `/#${sectionId}`;
+    if (location.pathname + location.hash !== target) navigate(target);
     scrollToSection(sectionId);
   };
 
-  const goToServicesPage = () => {
+  const goToServicesPage = (event) => {
+    if (!isRegularClick(event)) return;
+    event.preventDefault();
     closeMobileMenu();
     navigate('/services');
 
@@ -93,6 +95,7 @@ export default function Navbar({
       {/* NAVIGATION */}
       {/* ============================================ */}
       <nav
+        aria-label="Primary navigation"
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           resolvedScrolled
             ? resolvedIsMobile
@@ -103,9 +106,11 @@ export default function Navbar({
       >
         <div className="max-w-7xl mx-auto px-6 py-3 lg:py-4">
           <div className="flex items-center justify-between">
-            <div
+            <Link
+              to="/"
+              aria-label="Plexura home"
               className="flex items-center group cursor-pointer"
-              onClick={() => goToHomeSection('home')}
+              onClick={(event) => goToHomeSection('home', event)}
             >
               <span className="text-3xl md:text-4xl font-bold tracking-tight relative">
                 <span className="flex items-center">
@@ -142,7 +147,7 @@ export default function Navbar({
                   ))}
                 </span>
               </span>
-            </div>
+            </Link>
 
             <style>{`
               @keyframes logo-swap {
@@ -176,46 +181,53 @@ export default function Navbar({
             `}</style>
 
             <div className="hidden md:flex items-center space-x-8">
-              <button
-                onClick={() => goToHomeSection('home')}
+              <Link
+                to="/"
+                onClick={(event) => goToHomeSection('home', event)}
+                aria-current={location.pathname === '/' && !location.hash ? 'page' : undefined}
                 className="text-[#F4FAFB] hover:text-[#EA580C] transition-colors duration-200 relative group"
               >
                 Home
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#EA580C] group-hover:w-full transition-all duration-300" />
-              </button>
+              </Link>
 
-              <button
-                onClick={() => goToHomeSection('services')}
+              <Link
+                to="/#services"
+                onClick={(event) => goToHomeSection('services', event)}
                 className="text-[#F4FAFB] hover:text-[#EA580C] transition-colors duration-200 relative group"
               >
                 Solutions
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#EA580C] group-hover:w-full transition-all duration-300" />
-              </button>
+              </Link>
 
-              <button
+              <Link
+                to="/services"
                 onClick={goToServicesPage}
+                aria-current={location.pathname === '/services' ? 'page' : undefined}
                 className="text-[#F4FAFB] hover:text-[#EA580C] transition-colors duration-200 relative group"
               >
                 Services
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#EA580C] group-hover:w-full transition-all duration-300" />
-              </button>
+              </Link>
 
-              <button
-                onClick={() => goToHomeSection('about')}
+              <Link
+                to="/#about"
+                onClick={(event) => goToHomeSection('about', event)}
                 className="text-[#F4FAFB] hover:text-[#EA580C] transition-colors duration-200 relative group"
               >
                 About
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#EA580C] group-hover:w-full transition-all duration-300" />
-              </button>
+              </Link>
 
           
 
-              <button
-  onClick={() => goToHomeSection('contact')}
-  className="px-6 py-2 bg-gradient-to-r from-[#EA580C] to-[#FB923C] text-white font-bold rounded-lg hover:shadow-lg hover:shadow-orange-600/40 transition-all duration-200"
->
-  Contact Us
-</button>
+              <Link
+                to="/#contact"
+                onClick={(event) => goToHomeSection('contact', event)}
+                className="px-6 py-2 bg-gradient-to-r from-[#EA580C] to-[#FB923C] text-white font-bold rounded-lg hover:shadow-lg hover:shadow-orange-600/40 transition-all duration-200"
+              >
+                Contact Us
+              </Link>
             </div>
 
             <button
@@ -223,6 +235,7 @@ export default function Navbar({
               className="md:hidden p-2 text-[#EA580C] hover:text-[#EA580C] transition-colors"
               onClick={() => resolvedSetMobileMenuOpen(true)}
               aria-label="Open mobile menu"
+              aria-expanded={resolvedMobileMenuOpen}
             >
               <Menu size={24} />
             </button>
@@ -248,16 +261,16 @@ export default function Navbar({
             <div className="relative h-full flex flex-col">
               <div className="px-8 pt-8 pb-6">
                 <div className="flex items-center justify-between mb-6">
-                  <button
-                    type="button"
-                    onClick={() => goToHomeSection('home')}
+                  <Link
+                    to="/"
+                  onClick={(event) => goToHomeSection('home', event)}
                     className="text-3xl font-bold tracking-tight text-left"
                     aria-label="Go home"
                   >
                     <span className="flex items-center">
                       <img
                         src="/plexxx.png"
-                        alt="P"
+                        alt="Plexura"
                         className="w-[2em] h-[2em] object-contain inline-block"
                       />
                       {['l', 'e', 'x', 'u', 'r', 'a'].map((letter, index) => (
@@ -270,7 +283,7 @@ export default function Navbar({
                         </span>
                       ))}
                     </span>
-                  </button>
+                  </Link>
 
                   <button
                     type="button"
@@ -291,9 +304,9 @@ export default function Navbar({
               </div>
 
               <div className="flex-1 px-6 py-8 space-y-3 overflow-y-auto">
-                <button
-                  type="button"
-                  onClick={() => goToHomeSection('home')}
+                <Link
+                  to="/"
+                  onClick={(event) => goToHomeSection('home', event)}
                   className="group block relative w-full text-left"
                 >
                   <div className="relative px-6 py-5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-white/10 hover:border-[#2DD4BF]/50 transition-all duration-300 overflow-hidden">
@@ -314,11 +327,11 @@ export default function Navbar({
                       </div>
                     </div>
                   </div>
-                </button>
+                </Link>
 
-                <button
-                  type="button"
-                  onClick={() => goToHomeSection('services')}
+                <Link
+                  to="/#services"
+                  onClick={(event) => goToHomeSection('services', event)}
                   className="group block relative w-full text-left"
                 >
                   <div className="relative px-6 py-5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-white/10 hover:border-[#2DD4BF]/50 transition-all duration-300 overflow-hidden">
@@ -339,10 +352,10 @@ export default function Navbar({
                       </div>
                     </div>
                   </div>
-                </button>
+                </Link>
 
-                <button
-                  type="button"
+                <Link
+                  to="/services"
                   onClick={goToServicesPage}
                   className="group block relative w-full text-left"
                 >
@@ -354,7 +367,7 @@ export default function Navbar({
                           Services
                         </span>
                         <span className="block text-xs text-[#9FB6B2] mt-1">
-                          What we offer
+                          Web design, development &amp; IT
                         </span>
                       </div>
                       <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#F87171]/20 to-[#222B34]/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
@@ -364,11 +377,11 @@ export default function Navbar({
                       </div>
                     </div>
                   </div>
-                </button>
+                </Link>
 
-                <button
-                  type="button"
-                  onClick={() => goToHomeSection('about')}
+                <Link
+                  to="/#about"
+                  onClick={(event) => goToHomeSection('about', event)}
                   className="group block relative w-full text-left"
                 >
                   <div className="relative px-6 py-5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-white/10 hover:border-[#222B34]/50 transition-all duration-300 overflow-hidden">
@@ -389,36 +402,13 @@ export default function Navbar({
                       </div>
                     </div>
                   </div>
-                </button>
+                </Link>
 
-                <button
-                  type="button"
-                  onClick={() => goToHomeSection('team')}
-                  className="group block relative w-full text-left"
-                >
-                  <div className="relative px-6 py-5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-white/10 hover:border-[#F97316]/50 transition-all duration-300 overflow-hidden">
-                    <div className="absolute inset-0 bg-gradient-to-r from-[#F97316]/0 via-[#F97316]/10 to-[#F97316]/0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                    <div className="relative flex items-center justify-between">
-                      <div>
-                        <span className="block text-xl font-semibold text-[#F2F9FF] group-hover:text-[#2DD4BF] transition-colors duration-300">
-                          Our Team
-                        </span>
-                        <span className="block text-xs text-[#9FB6B2] mt-1">
-                          Meet the founders
-                        </span>
-                      </div>
-                      <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#F97316]/20 to-[#2DD4BF]/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                        <span className="text-[#2DD4BF] group-hover:translate-x-0.5 transition-transform duration-300">
-                          →
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </button>
+                
 
-                <button
-                  type="button"
-                  onClick={() => goToHomeSection('contact')}
+                <Link
+                  to="/#contact"
+                  onClick={(event) => goToHomeSection('contact', event)}
                   className="group block relative w-full text-left"
                 >
                   <div className="relative px-6 py-5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-white/10 hover:border-[#2DD4BF]/50 transition-all duration-300 overflow-hidden">
@@ -439,16 +429,16 @@ export default function Navbar({
                       </div>
                     </div>
                   </div>
-                </button>
+                </Link>
               </div>
 
               <div className="px-6 pb-8">
                 <div className="relative rounded-2xl bg-gradient-to-br from-[#F97316] via-[#2DD4BF] to-[#5EEAD4] p-[2px] overflow-hidden group">
                   <div className="absolute inset-0 bg-gradient-to-r from-[#2DD4BF] via-[#F97316] to-[#2DD4BF] animate-gradient-shift" />
 
-                  <button
-                    type="button"
-                    onClick={() => goToHomeSection('contact')}
+                  <Link
+                    to="/#contact"
+                  onClick={(event) => goToHomeSection('contact', event)}
                     className="relative block w-full px-6 py-4 bg-[#12171D] rounded-2xl text-white font-semibold text-lg hover:bg-transparent transition-all duration-300 group-hover:shadow-2xl group-hover:shadow-[#2DD4BF]/50"
                   >
                     <span className="relative z-10 flex items-center justify-center space-x-2">
@@ -457,7 +447,7 @@ export default function Navbar({
                         →
                       </span>
                     </span>
-                  </button>
+                  </Link>
                 </div>
 
                 <div className="mt-6 flex items-center justify-center space-x-6 text-xs text-[#9FB6B2]">
@@ -477,13 +467,13 @@ export default function Navbar({
                     Terms
                   </Link>
                   <span>•</span>
-                  <button
-                    type="button"
-                    onClick={() => goToHomeSection('contact')}
+                  <Link
+                    to="/#contact"
+                  onClick={(event) => goToHomeSection('contact', event)}
                     className="hover:text-[#2DD4BF] transition-colors"
                   >
                     Support
-                  </button>
+                  </Link>
                 </div>
               </div>
             </div>
