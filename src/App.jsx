@@ -143,22 +143,26 @@ export default function App() {
 
       <Navbar isScrolled={isScrolled} isMobile={isMobile} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} />
 
-      <Hero isMobile={isMobile} mobileMenuOpen={mobileMenuOpen} />
+      <div className="desktop-content">
+        <Hero isMobile={isMobile} mobileMenuOpen={mobileMenuOpen} />
 
-      <Services isMobile={isMobile} activeService={activeService} setActiveService={setActiveService} />
+        <Services isMobile={isMobile} activeService={activeService} setActiveService={setActiveService} />
 
-      <About isMobile={isMobile} />
+        <About isMobile={isMobile} />
 
-      
+        <Contact isMobile={isMobile} formSubmitted={formSubmitted} isSubmitting={isSubmitting} submitError={submitError} handleFormSubmit={handleFormSubmit} />
 
-      
-
-      <Contact isMobile={isMobile} formSubmitted={formSubmitted} isSubmitting={isSubmitting} submitError={submitError} handleFormSubmit={handleFormSubmit} />
-
-      <Footer />
+        <Footer />
+      </div>
 
       {/* Global Styles */}
       <style>{`
+        @media (min-width: 1024px) {
+          .desktop-content {
+            zoom: 0.8;
+          }
+        }
+
         @keyframes pulse-slow {
           0%, 100% { opacity: 0.15; transform: scale(1); }
           50% { opacity: 0.25; transform: scale(1.05); }
