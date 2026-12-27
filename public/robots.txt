@@ -1,4 +1,31 @@
+# robots.txt for https://plexura.net
+# All crawlers may access the whole public site.
+
 User-agent: *
+Allow: /
+
+# Search and AI crawlers, named so that access is explicit.
+# A crawler that finds its own name here ignores the "*" group above,
+# so any future Disallow rule must be added to both groups.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# Crawlers and controls that also cover AI model training.
+# To opt out of training, change "Allow: /" to "Disallow: /" in this group only.
+# Google-Extended also affects grounding in Gemini apps, but not Google Search.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://plexura.net/sitemap.xml

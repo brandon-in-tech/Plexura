@@ -1,0 +1,35 @@
+# Plexura
+
+> Plexura is a web design, web development, and IT consulting company. It works remotely with businesses across Nevada, Utah, California, and the western United States, and serves clients nationwide. It covers custom websites, marketing and customer automation, IT infrastructure, networking, cloud, and AI integration, so a business can use one provider for its website and the systems behind it.
+
+- Contact: daniel.velez@plexura.net, (702) 779-3763
+- How it operates: a remote company serving multiple markets, including Las Vegas and Salt Lake City
+- Pricing: custom quotes in U.S. dollars, set out in a written proposal or service agreement
+- Process: understand, plan, implement, hand over, with scope agreed before implementation
+- After delivery: workmanship defects are corrected at no additional charge within 30 days of project delivery
+- Ownership: clients own the custom content, designs, and code created for their project once it is paid in full (Plexura keeps its reusable tools and components)
+
+## Services
+
+- [Web Design & Development](https://plexura.net/#web-development): custom responsive websites with form, booking, CRM, and analytics integrations, using React, Next.js, or WordPress
+- [IT Infrastructure](https://plexura.net/#it-infrastructure): technology planning, servers, storage, virtualization, workstations, home offices, and POS equipment
+- [Network Setup](https://plexura.net/#network-setup): Wi-Fi, switching, routing, VLANs, firewalls, and VPNs for businesses and homes
+- [Cloud Solutions](https://plexura.net/#cloud-consulting): Microsoft 365, Google Workspace, Azure, identity and access, and email and file migration
+- [AI Consulting](https://plexura.net/#ai-consulting): AI use-case planning, Microsoft 365 Copilot, ChatGPT, and Gemini adoption, assistants, and workflow automation
+- Website care: website hosting and maintenance
+- Customer systems and automation: CRM implementation, booking systems, missed-call text-back, and SMS and email automation
+- Marketing: review management, branding, SEO, and digital marketing
+- [All services in detail](https://plexura.net/services): capabilities, platforms, and deliverables for the five core technology services
+
+## Company
+
+- [Home](https://plexura.net/): overview of Plexura
+- [About and process](https://plexura.net/#about): how projects are planned and delivered
+- [Contact](https://plexura.net/#contact): project inquiry form
+- [Full company information](https://plexura.net/llms-full.txt): the long version of this file
+
+## Optional
+
+- [Terms of Service](https://plexura.net/terms): payment, ownership, warranty, and liability terms
+- [Privacy Policy](https://plexura.net/privacy): how personal information is handled
+- [LinkedIn](https://www.linkedin.com/company/plexura/): company profile
