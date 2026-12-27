@@ -280,7 +280,6 @@ export default function Services() {
 
   const navigate = useNavigate();
   const contactTimer = useRef(null);
-  const currentService = services[activeService];
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 20);
@@ -1090,54 +1089,67 @@ export default function Services() {
               id="sv-service-details"
               aria-labelledby="sv-current-title"
             >
-              <div className="sv-summary">
-                <h2 id="sv-current-title">{currentService.title}</h2>
-                <p className="sv-tagline">{currentService.tagline}</p>
-                <p className="sv-description">
-                  {currentService.description}
-                </p>
-              </div>
+              {/* Every service is in the page, so crawlers can read them all.
+                  Only the selected one is shown. */}
+              {services.map((service, index) => {
+                const isActive = activeService === index;
 
-              <div key={currentService.id}>
-                <DetailSection title="How we can help" defaultOpen>
-                  <div className="sv-capabilities">
-                    {currentService.capabilities.map((capability) => (
-                      <div className="sv-capability" key={capability.title}>
-                        <h3>{capability.title}</h3>
-                        <p>{capability.text}</p>
-                      </div>
-                    ))}
+                return (
+                  <div key={service.id} hidden={!isActive}>
+                    <div className="sv-summary">
+                      <h2 id={isActive ? 'sv-current-title' : undefined}>
+                        {service.title}
+                      </h2>
+                      <p className="sv-tagline">{service.tagline}</p>
+                      <p className="sv-description">
+                        {service.description}
+                      </p>
+                    </div>
+
+                    {/* The key resets the open sections when a service is selected. */}
+                    <div key={isActive ? 'shown' : 'hidden'}>
+                      <DetailSection title="How we can help" defaultOpen>
+                        <div className="sv-capabilities">
+                          {service.capabilities.map((capability) => (
+                            <div className="sv-capability" key={capability.title}>
+                              <h3>{capability.title}</h3>
+                              <p>{capability.text}</p>
+                            </div>
+                          ))}
+                        </div>
+                      </DetailSection>
+
+                      <DetailSection title="Platforms & technologies">
+                        <ul className="sv-tools">
+                          {service.technologies.map((technology) => (
+                            <li key={technology}>{technology}</li>
+                          ))}
+                        </ul>
+                        <p className="sv-platform-note">
+                          Platform selection, licensing, compatibility, and
+                          implementation scope are confirmed during discovery.
+                        </p>
+                      </DetailSection>
+
+                      <DetailSection title="Project deliverables">
+                        <ul className="sv-deliverables">
+                          {service.deliverables.map((deliverable) => (
+                            <li key={deliverable}>
+                              <Check size={18} aria-hidden="true" />
+                              <span>{deliverable}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </DetailSection>
+                    </div>
+
+                    <aside className="sv-example">
+                      <h3>Example project</h3>
+                      <p>{service.example}</p>
+                    </aside>
                   </div>
-                </DetailSection>
-
-                <DetailSection title="Platforms & technologies">
-                  <ul className="sv-tools">
-                    {currentService.technologies.map((technology) => (
-                      <li key={technology}>{technology}</li>
-                    ))}
-                  </ul>
-                  <p className="sv-platform-note">
-                    Platform selection, licensing, compatibility, and
-                    implementation scope are confirmed during discovery.
-                  </p>
-                </DetailSection>
-
-                <DetailSection title="Project deliverables">
-                  <ul className="sv-deliverables">
-                    {currentService.deliverables.map((deliverable) => (
-                      <li key={deliverable}>
-                        <Check size={18} aria-hidden="true" />
-                        <span>{deliverable}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </DetailSection>
-              </div>
-
-              <aside className="sv-example">
-                <h3>Example project</h3>
-                <p>{currentService.example}</p>
-              </aside>
+                );
+              })}
             </section>
 
             <section className="sv-process" aria-labelledby="sv-process-title">

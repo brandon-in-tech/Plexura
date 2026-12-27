@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   MapPin,
@@ -23,8 +23,10 @@ export default function Footer() {
   const navigate = useNavigate();
   const location = useLocation();
   const scrollTimer = useRef(null);
+  const [year, setYear] = useState(__BUILD_YEAR__);
 
   useEffect(() => {
+    setYear(new Date().getFullYear());
     return () => window.clearTimeout(scrollTimer.current);
   }, []);
 
@@ -742,29 +744,29 @@ export default function Footer() {
               <li className="pf-contact-item">
                 <MapPin size={16} aria-hidden="true" />
                 <span>
-                  Las Vegas, Nevada
+                  Serving Las Vegas, Salt Lake City,
                   <br />
-                  Salt Lake City, Utah
+                  and remote clients nationwide
                 </span>
               </li>
 
               <li>
                 <a
                   className="pf-contact-item"
-                  href="mailto:contact@plexura.com"
+                  href="mailto:daniel.velez@plexura.net"
                 >
                   <Mail size={16} aria-hidden="true" />
-                  <span>contact@plexura.com</span>
+                  <span>Account Executive: daniel.velez@plexura.net</span>
                 </a>
               </li>
 
               <li>
                 <a
                   className="pf-contact-item"
-                  href="tel:+18013478072"
+                  href="tel:+17027793763"
                 >
                   <Phone size={16} aria-hidden="true" />
-                  <span>(801) 347-8072</span>
+                  <span>(702) 779-3763</span>
                 </a>
               </li>
             </ul>
@@ -782,7 +784,7 @@ export default function Footer() {
 
         <div className="pf-bottom">
           <p className="pf-copyright">
-            © {new Date().getFullYear()} Plexura. All rights reserved.
+            © {year} Plexura. All rights reserved.
           </p>
 
           <div className="pf-bottom-right">

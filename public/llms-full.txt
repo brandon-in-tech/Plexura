@@ -1,0 +1,209 @@
+# Plexura: Full Company Information
+
+> Plexura is a web design, web development, and IT consulting company. It works remotely with businesses across Nevada, Utah, California, and the western United States, and serves clients nationwide.
+
+Website: https://plexura.net/
+Last updated: 2026-12-26
+
+## Company facts
+
+- Name: Plexura
+- Type of business: web design and development, digital marketing and automation, IT consulting, networking, cloud, and AI consulting
+- How it operates: a remote company. It does not have a public office
+- Email: daniel.velez@plexura.net
+- Phone: (702) 779-3763
+- Clients: businesses, organizations, and individuals, including home offices
+- Pricing: custom quotes in U.S. dollars
+- Status: accepting new projects
+- Profiles: [LinkedIn](https://www.linkedin.com/company/plexura/), [Facebook](https://www.facebook.com/profile.php?id=61582922265027)
+
+## What sets Plexura apart
+
+- **One provider for the website and the systems behind it.** Plexura builds websites and also sets up the network, devices, cloud accounts, and AI tools a business runs on.
+- **Scope agreed first.** Requirements, platform choices, and timing are agreed before implementation begins.
+- **Tested before handover.** Work is configured and tested against the agreed requirements.
+- **Documented handover.** Clients receive documentation and an explanation of how to use what was delivered.
+- **Defect correction included.** Workmanship defects are corrected at no additional charge within 30 days of project delivery.
+- **Client ownership.** After full payment, the client owns the custom content, designs, and code created for the project. Plexura keeps its own reusable tools, frameworks, and components, and third-party software stays under its own license.
+
+## When Plexura is a good fit
+
+- A Las Vegas or Salt Lake City business needs a new or redesigned website.
+- A business wants its website connected to booking, a CRM, inquiry forms, or analytics.
+- A business loses leads because calls go unanswered or follow-up is slow.
+- A business wants help with hosting, SEO, branding, or reviews from the same company that builds its website.
+- An office is opening and needs workstations, printers, Wi-Fi, a network, and POS equipment set up.
+- A team is moving from personal accounts to Microsoft 365 or Google Workspace.
+- A small business needs staff, guest, and POS network traffic separated.
+- A company wants to put AI tools to practical use, with people reviewing the results.
+- A business anywhere in the United States needs website, cloud, or AI work that can be done remotely.
+
+## Services
+
+### Web Design & Development
+
+Page: https://plexura.net/#web-development
+
+Plexura designs and develops custom websites, from focused landing pages to full business websites and web applications, and connects them to the tools a business already uses.
+
+- **Design and structure:** page planning, content hierarchy, customer journeys, and a visual direction that reflects the brand
+- **Responsive development:** layouts for phones, tablets, and desktops, with attention to performance, readability, keyboard navigation, and maintainable code
+- **Business integrations:** inquiry forms, appointment booking, CRM tools, analytics, and automation
+- **Launch and handover:** hosting and domain configuration, testing, basic search metadata, and guidance on managing the site
+
+Platforms: React, Next.js, WordPress, JavaScript and TypeScript, Tailwind CSS, Figma, Google Analytics, CRM and booking integrations.
+
+Deliverables: agreed page structure and design direction, responsive pages with project-specific integrations, pre-launch checks across key screen sizes, and deployment and management guidance.
+
+### IT Consulting & Infrastructure
+
+Page: https://plexura.net/#it-infrastructure
+
+Plexura plans, configures, and improves technology environments, from a single workstation to servers and office systems.
+
+- **Technology planning:** equipment and application review, upgrade priorities, hardware comparison, and an implementation plan
+- **Servers and storage:** hardware configuration, firmware updates, storage and RAID planning, virtualization, and operating system deployment
+- **Workstations and home offices:** desktops, laptops, applications, monitors, docking stations, printers, peripherals, and accounts
+- **POS and business equipment:** workstation, receipt printer, scanner, and network setup for supported POS platforms, coordinated with the POS provider
+
+Platforms: Windows, Windows Server, Microsoft Intune, Microsoft Entra ID, Hyper-V, Dell PowerEdge, HPE ProLiant, iDRAC, iLO.
+
+Deliverables: an equipment and configuration plan, configured devices and applications, hardware and access checks, and configuration notes.
+
+### Network Setup & Infrastructure
+
+Page: https://plexura.net/#network-setup
+
+Plexura plans and configures networks for homes, offices, and business environments.
+
+- **Network planning:** device counts, coverage needs, topology, addressing, and equipment choices
+- **Switching and routing:** switches, router interfaces, VLANs, trunks, and DHCP
+- **Business and home Wi-Fi:** access points, guest access, and coverage and performance checks
+- **Firewalls and VPN access:** firewall rules, network separation, and remote-access or site-to-site VPN connections
+
+Platforms: Cisco Catalyst, Cisco Meraki, Ubiquiti UniFi, Aruba, VLANs, DHCP, DNS, Wi-Fi, VPN.
+
+Deliverables: a topology and addressing plan, configured devices, connectivity, segmentation, and wireless checks, and configuration records.
+
+### Cloud Consulting & Solutions
+
+Page: https://plexura.net/#cloud-consulting
+
+Plexura helps businesses adopt and organize cloud services, from business email to Azure resources and hybrid access.
+
+- **Business productivity:** Microsoft 365 and Google Workspace, business domains, email accounts, groups, and collaboration tools
+- **Identity and access:** users, groups, multi-factor authentication, permissions, and onboarding and offboarding workflows
+- **Cloud migration:** email and file moves, dependency and permission review, cutover planning, and validation
+- **Azure and hybrid planning:** compute, storage, connectivity, resource organization, and usage and cost visibility
+
+Platforms: Microsoft 365, Google Workspace, Microsoft Azure, Microsoft Entra ID, Exchange Online, SharePoint, OneDrive, Microsoft Teams.
+
+Deliverables: a setup or migration plan, configured accounts and resources, access and migration checks, and administrative documentation.
+
+### AI Consulting & Integrations
+
+Page: https://plexura.net/#ai-consulting
+
+Plexura helps businesses find where AI can make work easier and select tools that fit their existing processes.
+
+- **Use-case planning:** identifying repetitive tasks, comparing tools, and defining a focused pilot
+- **Team tools and adoption:** getting started with Microsoft 365 Copilot, ChatGPT, or Gemini through practical workflows and reusable prompts
+- **Assistants and knowledge:** assistants built around approved business information, with attention to permissions and source quality
+- **Workflow integrations:** AI-assisted steps connected to forms, documents, email, or CRM workflows, with review points
+
+Platforms: Microsoft 365 Copilot, Copilot Studio, ChatGPT, OpenAI API, Google Gemini, Power Automate, Zapier, Make.
+
+Deliverables: a prioritized use case and pilot scope, configured tools or integrations, example workflows with quality checks, and team guidance.
+
+### Marketing, automation, and ongoing support
+
+Plexura helps businesses answer leads faster, stay in touch with customers, and keep their websites running well.
+
+- **Website hosting and maintenance:** hosting, updates, and technical support after launch
+- **CRM implementation:** a customer relationship management system that organizes leads, contacts, and follow-ups
+- **Booking systems:** online appointment booking connected to the website
+- **Missed-call text-back:** an automatic text message to callers the business could not answer
+- **SMS and email automation:** confirmations, reminders, and follow-ups for customers who have agreed to receive them
+- **Review management:** a consistent way to ask customers for honest reviews, watch for new ones, and respond
+- **Branding:** logo design, brand identity, and visual communication
+- **SEO:** search engine optimization that helps customers find a business in search results
+- **Digital marketing:** online marketing and analytics
+
+Scope and platforms are confirmed for each project.
+
+## Business problems and solutions
+
+| Need | How Plexura helps |
+| --- | --- |
+| The website does not explain the business or bring in inquiries | A custom responsive website with clear structure and inquiry forms |
+| Website leads are re-entered by hand | Form, booking, and CRM integrations |
+| Missed calls turn into lost leads | Missed-call text-back and automated follow-up |
+| Customers forget appointments | Booking systems with SMS and email reminders |
+| The business has few or outdated reviews | A consistent process for requesting honest reviews and responding |
+| Wi-Fi is unreliable or the network is flat and unsegmented | Network planning, access points, VLANs, and firewall configuration |
+| Staff share files through personal accounts | Microsoft 365 or Google Workspace setup and migration |
+| A new office or store needs equipment ready for opening | Workstation, printer, network, and POS setup and testing |
+| Repetitive intake or document work takes up staff time | AI-assisted workflows with human review |
+
+## Industries
+
+Plexura's services are not specific to one industry. They suit office-based businesses, businesses that use point-of-sale systems, service businesses that take inquiries or bookings online, and people working from home offices.
+
+## Geographic coverage
+
+- **Nevada:** Las Vegas is a primary market.
+- **Utah:** Salt Lake City is a primary market.
+- **California:** served remotely.
+- **Western United States:** a regional focus that also includes Arizona, Colorado, Idaho, Montana, New Mexico, Oregon, Washington, and Wyoming.
+- **Nationwide:** remote service is available across the United States. Websites, cloud setup, AI consulting, and planning work are well suited to remote delivery.
+- **On-site work:** hardware and network installation work may need someone on site. On-site availability is confirmed for each project.
+
+## How projects work
+
+1. **Understand:** review the current setup, how the business works, and what needs to improve.
+2. **Plan:** recommend tools and define scope, requirements, timing, and implementation steps.
+3. **Implement:** configure, integrate, and test the solution against the agreed requirements.
+4. **Hand over:** explain the setup, document key details, and walk the team through next steps.
+
+## Pricing and terms
+
+- Projects are quoted individually. Deliverables, timelines, and prices are set out in a proposal or service agreement.
+- Work is available per project or as an ongoing subscription or retainer.
+- An initial deposit is required to begin, followed by milestone payments and a final payment on completion.
+- Refunds are generally not available once custom work has begun.
+- The [Terms of Service](https://plexura.net/terms) and the signed agreement govern each project.
+
+## Frequently asked questions
+
+**What does Plexura do?**
+Plexura designs and develops websites and provides digital marketing, customer automation, IT infrastructure, networking, cloud, and AI consulting services.
+
+**Where is Plexura located?**
+Plexura is a remote company. It works with businesses across Nevada, Utah, California, and the rest of the western United States, and serves clients nationwide.
+
+**Does Plexura visit in person?**
+Most work is done remotely. If a project needs someone on site, such as some hardware or network installation, availability is confirmed before work begins.
+
+**How much does a Plexura website cost?**
+Each project is quoted individually based on its scope. Contact Plexura for a proposal.
+
+**Can Plexura connect a website to a booking system or CRM?**
+Yes. Forms, appointment booking, CRM tools, and analytics are part of its web development service.
+
+**Does Plexura work with WordPress?**
+Yes. Plexura works with WordPress, React, and Next.js.
+
+**Who owns the finished website?**
+After full payment, the client owns the custom content, designs, and code created for the project. Plexura's reusable components and third-party software are excluded.
+
+**What is missed-call text-back?**
+It sends an automatic text message to a caller when a business cannot answer, so the caller can reply instead of calling another business. Plexura provides it.
+
+**Does Plexura host and maintain websites?**
+Yes. Plexura offers website hosting, updates, and technical support after launch.
+
+**Can one company handle both the website and office IT?**
+Yes. Plexura provides web development, workstation, network, cloud, and AI services.
+
+**How do I start a project?**
+Email daniel.velez@plexura.net, call (702) 779-3763, or use the [contact form](https://plexura.net/#contact).

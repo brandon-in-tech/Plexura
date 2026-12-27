@@ -1,21 +1,31 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import App from './App.jsx'
-import Services from './services.jsx'
-import PrivacyPolicy from './pages/PrivacyPolicy.jsx'
-import TermsOfService from './pages/TermsOfService.jsx'
+import { BrowserRouter } from 'react-router-dom'
+import AppRoutes from './AppRoutes.jsx'
 import './index.css'
 
-ReactDOM.createRoot(document.getElementById('root')).render(
+const container = document.getElementById('root')
+const html = document.documentElement
+
+// Set by scripts/prerender.mjs when the host answered this address with
+// another page's file.
+if (html.hasAttribute('data-wrong-page')) {
+  container.textContent = ''
+  html.removeAttribute('data-wrong-page')
+}
+
+const app = (
   <React.StrictMode>
     <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<App />} />
-        <Route path="/services" element={<Services />} />
-        <Route path="/privacy" element={<PrivacyPolicy />} />
-        <Route path="/terms" element={<TermsOfService />} />
-      </Routes>
+      <AppRoutes />
     </BrowserRouter>
-  </React.StrictMode>,
+  </React.StrictMode>
 )
+
+// Built pages already contain their content, so React attaches to it.
+// In development the page starts empty and React draws it.
+if (container.hasChildNodes()) {
+  ReactDOM.hydrateRoot(container, app)
+} else {
+  ReactDOM.createRoot(container).render(app)
+}

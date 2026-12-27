@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Search engine metadata -->
+  <!-- Search engine metadata. The build writes each page's own version from src/seo/pages.js. -->
   <title>Las Vegas Web Design &amp; Development | Plexura</title>
-  <meta name="description" content="Plexura designs and develops custom websites, responsive business sites, and web applications for businesses in Las Vegas, Salt Lake City, and beyond.">
+  <meta name="description" content="Plexura is a remote web design, development, and IT consulting company for businesses in Las Vegas, Salt Lake City, and across the western U.S.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Plexura">
 
@@ -15,100 +15,249 @@
   <meta property="og:site_name" content="Plexura">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Las Vegas Web Design &amp; Development | Plexura">
-  <meta property="og:description" content="Custom business websites, responsive web design, and web development in Las Vegas and Salt Lake City.">
+  <meta property="og:description" content="Websites, IT, cloud, networking, and AI help for businesses in Las Vegas, Salt Lake City, and across the western U.S. Remote nationwide.">
   <meta property="og:image" content="https://plexura.net/hero-desktop.png">
   <meta property="og:image:width" content="1672">
   <meta property="og:image:height" content="941">
   <meta property="og:image:alt" content="Plexura web design and technology services">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Las Vegas Web Design &amp; Development | Plexura">
-  <meta name="twitter:description" content="Custom website design and development for businesses in Las Vegas and Salt Lake City.">
+  <meta name="twitter:description" content="Websites, IT, cloud, networking, and AI help for businesses in Las Vegas, Salt Lake City, and across the western U.S. Remote nationwide.">
   <meta name="twitter:image" content="https://plexura.net/hero-desktop.png">
   <meta name="twitter:image:alt" content="Plexura web design and technology services">
-
-  <!-- Route-specific metadata for direct visits to existing React routes. -->
-  <script>
-    (() => {
-      const origin = 'https://plexura.net';
-      const pages = {
-        '/': {
-          title: 'Las Vegas Web Design & Development | Plexura',
-          description: 'Plexura designs and develops custom websites, responsive business sites, and web applications for businesses in Las Vegas, Salt Lake City, and beyond.'
-        },
-        '/services': {
-          title: 'Web Design, Development & IT Services | Plexura',
-          description: 'Explore Plexura’s custom web design, responsive website development, business integrations, IT consulting, networking, cloud, and AI services.'
-        },
-        '/privacy': {
-          title: 'Privacy Policy | Plexura',
-          description: 'Learn how Plexura collects, uses, and protects personal information.'
-        },
-        '/terms': {
-          title: 'Terms of Service | Plexura',
-          description: 'Read the terms governing Plexura’s website and professional technology services.'
-        }
-      };
-
-      function updateMetadata() {
-        const path = window.location.pathname.replace(/\/+$/, '') || '/';
-        const page = Object.prototype.hasOwnProperty.call(pages, path) ? pages[path] : null;
-        document.querySelector('link[rel="canonical"]')?.remove();
-        const robots = document.querySelector('meta[name="robots"]');
-        if (!page) {
-          document.title = 'Page Not Found | Plexura';
-          robots.content = 'noindex, follow';
-          return;
-        }
-
-        const url = origin + path;
-        robots.content = 'index, follow, max-image-preview:large';
-        document.title = page.title;
-        document.querySelector('meta[name="description"]').content = page.description;
-        for (const property of ['og:title', 'twitter:title']) {
-          document.querySelector(`meta[property="${property}"], meta[name="${property}"]`).content = page.title;
-        }
-        for (const property of ['og:description', 'twitter:description']) {
-          document.querySelector(`meta[property="${property}"], meta[name="${property}"]`).content = page.description;
-        }
-
-        const canonical = document.createElement('link');
-        canonical.rel = 'canonical';
-        canonical.href = url;
-        document.head.appendChild(canonical);
-
-        let ogUrl = document.querySelector('meta[property="og:url"]');
-        if (!ogUrl) {
-          ogUrl = document.createElement('meta');
-          ogUrl.setAttribute('property', 'og:url');
-          document.head.appendChild(ogUrl);
-        }
-        ogUrl.content = url;
-      }
-
-      updateMetadata();
-      window.addEventListener('popstate', updateMetadata);
-    })();
-  </script>
 
   <!-- Accurate business structured data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://plexura.net/#organization",
-    "name": "Plexura",
-    "url": "https://plexura.net/",
-    "logo": "https://plexura.net/plexxx.png",
-    "description": "Custom website design and development, responsive business websites, web applications, and IT consulting.",
-    "email": "contact@plexura.com",
-    "telephone": "+18013478072",
-    "areaServed": [
-      { "@type": "City", "name": "Las Vegas" },
-      { "@type": "City", "name": "Salt Lake City" }
-    ],
-    "sameAs": [
-      "https://www.linkedin.com/company/plexura/",
-      "https://www.facebook.com/profile.php?id=61582922265027"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://plexura.net/#organization",
+        "name": "Plexura",
+        "url": "https://plexura.net/",
+        "logo": "https://plexura.net/plexxx.png",
+        "image": "https://plexura.net/hero-desktop.png",
+        "description": "Plexura designs and develops custom websites and provides digital marketing, customer automation, IT infrastructure, networking, cloud, and AI consulting as a remote company serving businesses in Nevada, Utah, California, and the western United States, and clients nationwide.",
+        "email": "daniel.velez@plexura.net",
+        "telephone": "+17027793763",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "daniel.velez@plexura.net",
+          "telephone": "+17027793763",
+          "url": "https://plexura.net/#contact",
+          "areaServed": "US"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Las Vegas", "containedInPlace": {"@type": "State", "name": "Nevada"} },
+          { "@type": "City", "name": "Salt Lake City", "containedInPlace": {"@type": "State", "name": "Utah"} },
+          { "@type": "State", "name": "Nevada" },
+          { "@type": "State", "name": "Utah" },
+          { "@type": "State", "name": "California" },
+          { "@type": "State", "name": "Arizona" },
+          { "@type": "State", "name": "Colorado" },
+          { "@type": "State", "name": "Idaho" },
+          { "@type": "State", "name": "Montana" },
+          { "@type": "State", "name": "New Mexico" },
+          { "@type": "State", "name": "Oregon" },
+          { "@type": "State", "name": "Washington" },
+          { "@type": "State", "name": "Wyoming" },
+          { "@type": "Country", "name": "United States" }
+        ],
+        "knowsAbout": [
+          "Web Design & Development",
+          "IT Infrastructure",
+          "Network Setup",
+          "Cloud Solutions",
+          "AI Consulting",
+          "Website Hosting & Maintenance",
+          "CRM Implementation",
+          "Booking Systems",
+          "Missed-Call Text-Back",
+          "SMS & Email Automation",
+          "Review Management",
+          "Branding",
+          "SEO",
+          "Digital Marketing"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Plexura services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": {"@id": "https://plexura.net/#service-web-development"} },
+            { "@type": "Offer", "itemOffered": {"@id": "https://plexura.net/#service-it-infrastructure"} },
+            { "@type": "Offer", "itemOffered": {"@id": "https://plexura.net/#service-network-setup"} },
+            { "@type": "Offer", "itemOffered": {"@id": "https://plexura.net/#service-cloud-consulting"} },
+            { "@type": "Offer", "itemOffered": {"@id": "https://plexura.net/#service-ai-consulting"} },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Website Hosting & Maintenance"} },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "CRM Implementation"} },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Booking Systems"} },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Missed-Call Text-Back"} },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "SMS & Email Automation"} },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Review Management"} },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Branding"} },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "SEO"} },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Digital Marketing"} }
+          ]
+        },
+        "sameAs": ["https://www.linkedin.com/company/plexura/", "https://www.facebook.com/profile.php?id=61582922265027"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://plexura.net/#website",
+        "url": "https://plexura.net/",
+        "name": "Plexura",
+        "inLanguage": "en-US",
+        "publisher": { "@id": "https://plexura.net/#organization" }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://plexura.net/#service-web-development",
+        "name": "Web Design & Development",
+        "serviceType": "Web design and development",
+        "description": "Custom websites combining professional design, responsive development, and useful integrations.",
+        "url": "https://plexura.net/#web-development",
+        "provider": { "@id": "https://plexura.net/#organization" },
+        "areaServed": [
+          { "@type": "State", "name": "Nevada" },
+          { "@type": "State", "name": "Utah" },
+          { "@type": "State", "name": "California" },
+          { "@type": "Country", "name": "United States" }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Web Design & Development",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Custom website design and development" }
+            },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Responsive layouts and performance"} },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Forms, booking, and CRM integrations" }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://plexura.net/#service-it-infrastructure",
+        "name": "IT Infrastructure",
+        "serviceType": "IT consulting and infrastructure",
+        "description": "Reliable systems, workstations, and business hardware configured for your operations.",
+        "url": "https://plexura.net/#it-infrastructure",
+        "provider": { "@id": "https://plexura.net/#organization" },
+        "areaServed": [
+          { "@type": "State", "name": "Nevada" },
+          { "@type": "State", "name": "Utah" },
+          { "@type": "State", "name": "California" },
+          { "@type": "Country", "name": "United States" }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "IT Infrastructure",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "IT consulting and infrastructure planning" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Servers, storage, and virtualization" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Workstation, home office, and POS setup" }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://plexura.net/#service-network-setup",
+        "name": "Network Setup",
+        "serviceType": "Network setup and infrastructure",
+        "description": "Dependable connectivity for your business or home, from Wi-Fi to enterprise networking.",
+        "url": "https://plexura.net/#network-setup",
+        "provider": { "@id": "https://plexura.net/#organization" },
+        "areaServed": [
+          { "@type": "State", "name": "Nevada" },
+          { "@type": "State", "name": "Utah" },
+          { "@type": "State", "name": "California" },
+          { "@type": "Country", "name": "United States" }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Network Setup",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Business and home Wi-Fi setup"} },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Switches, routers, and network segmentation" }
+            },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Firewall and VPN configuration"} }
+          ]
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://plexura.net/#service-cloud-consulting",
+        "name": "Cloud Solutions",
+        "serviceType": "Cloud consulting",
+        "description": "Cloud platforms configured around how your team works, shares information, and connects.",
+        "url": "https://plexura.net/#cloud-consulting",
+        "provider": { "@id": "https://plexura.net/#organization" },
+        "areaServed": [
+          { "@type": "State", "name": "Nevada" },
+          { "@type": "State", "name": "Utah" },
+          { "@type": "State", "name": "California" },
+          { "@type": "Country", "name": "United States" }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Cloud Solutions",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Microsoft 365 and Google Workspace"} },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Azure planning and cloud migration"} },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Identity, access, and hybrid connectivity" }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://plexura.net/#service-ai-consulting",
+        "name": "AI Consulting",
+        "serviceType": "AI consulting and integration",
+        "description": "Practical AI tools and integrations that simplify work and connect your business processes.",
+        "url": "https://plexura.net/#ai-consulting",
+        "provider": { "@id": "https://plexura.net/#organization" },
+        "areaServed": [
+          { "@type": "State", "name": "Nevada" },
+          { "@type": "State", "name": "Utah" },
+          { "@type": "State", "name": "California" },
+          { "@type": "Country", "name": "United States" }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "AI Consulting",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Microsoft Copilot and AI tool adoption" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "AI assistants and application integrations" }
+            },
+            { "@type": "Offer", "itemOffered": {"@type": "Service", "name": "Workflow automation and onboarding"} }
+          ]
+        }
+      }
     ]
   }
   </script>
@@ -130,6 +279,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <!-- Add the actual Google or Bing verification tags here if using HTML verification. -->
+
+  <!-- Without JavaScript, show the text that normally fades in. -->
+  <noscript><style>#root [style*="opacity:0"] { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
   <div id="root"></div>

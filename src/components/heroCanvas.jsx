@@ -16,10 +16,11 @@ const KEYFRAMES = `
 `;
 
 function useIsMobile(breakpoint = 1024) {
-  const read = () => typeof window !== 'undefined' && window.innerWidth < breakpoint;
-  const [isMobile, setIsMobile] = useState(read);
+  // Starts as desktop to match the prerendered HTML, then corrects itself.
+  const [isMobile, setIsMobile] = useState(false);
   useEffect(() => {
     const onResize = () => setIsMobile(window.innerWidth < breakpoint);
+    onResize();
     window.addEventListener('resize', onResize);
     window.addEventListener('orientationchange', onResize);
     return () => {
