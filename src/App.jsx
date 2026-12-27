@@ -103,7 +103,7 @@ export default function App() {
       } else if (error.message.includes('Server error')) {
         errorMessage += error.message;
       } else {
-        errorMessage += 'Please try again or email us at contact@plexura.com';
+        errorMessage += 'Please try again or email us at daniel.velez@plexura.net';
       }
       setSubmitError(errorMessage);
     } finally {

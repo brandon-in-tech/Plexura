@@ -60,7 +60,7 @@ export default function PrivacyPolicy() {
                     Welcome to Plexura. We are committed to protecting your personal information and your right to privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.
                   </p>
                   <p>
-                    If you have any questions or concerns about this policy or our practices with regards to your personal information, please contact us at <a href="mailto:privacy@plexura.com" className="text-gray-900 underline underline-offset-2 hover:text-black">privacy@plexura.com</a>.
+                    If you have any questions or concerns about this policy or our practices with regards to your personal information, please contact us at <a href="mailto:daniel.velez@plexura.net" className="text-gray-900 underline underline-offset-2 hover:text-black">daniel.velez@plexura.net</a>.
                   </p>
                   <p>
                     By using our services, you agree to the collection and use of information in accordance with this policy. This Privacy Policy applies to all information collected through our services and/or any related services, sales, marketing, or events.
@@ -310,11 +310,11 @@ export default function PrivacyPolicy() {
                     <div className="space-y-2">
                       <div className="flex items-center space-x-3">
                         
-                        <a href="mailto:privacy@plexura.com" className="text-gray-900 underline underline-offset-2 hover:text-black">privacy@plexura.com</a>
+                        <a href="mailto:daniel.velez@plexura.net" className="text-gray-900 underline underline-offset-2 hover:text-black">daniel.velez@plexura.net</a>
                       </div>
                       <div className="flex items-center space-x-3">
                         
-                        <a href="tel:+18013478072" className="text-gray-900 underline underline-offset-2 hover:text-black">(801) 347-8072</a>
+                        <a href="tel:+17027793763" className="text-gray-900 underline underline-offset-2 hover:text-black">(702) 779-3763</a>
                       </div>
                     </div>
                     <p className="mt-4 text-sm">
@@ -380,15 +380,15 @@ export default function PrivacyPolicy() {
                   <div className="grid md:grid-cols-2 gap-6">
                     <div className="bg-white border border-gray-200 rounded-xl p-6">
                       <h4 className="text-gray-900 font-semibold mb-4">Email Us</h4>
-                      <a href="mailto:privacy@plexura.com" className="text-gray-900 hover:text-gray-900 transition-colors text-lg">
-                        privacy@plexura.com
+                      <a href="mailto:daniel.velez@plexura.net" className="text-gray-900 hover:text-gray-900 transition-colors text-lg">
+                        daniel.velez@plexura.net
                       </a>
                     </div>
 
                     <div className="bg-white border border-gray-200 rounded-xl p-6">
                       <h4 className="text-gray-900 font-semibold mb-4">Call Us</h4>
-                      <a href="tel:+18013478072" className="text-gray-900 hover:text-gray-900 transition-colors text-lg">
-                        (801) 347-8072
+                      <a href="tel:+17027793763" className="text-gray-900 hover:text-gray-900 transition-colors text-lg">
+                        (702) 779-3763
                       </a>
                     </div>
 

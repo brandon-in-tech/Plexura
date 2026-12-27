@@ -23,23 +23,32 @@ const serviceOptions = [
   'Cloud Consulting & Solutions',
   'AI Consulting & Integrations',
   'Web Design & Development',
+  'Website Hosting & Maintenance',
+  'CRM Implementation',
+  'Booking Systems',
+  'Missed-Call Text-Back',
+  'SMS & Email Automation',
+  'Review Management',
+  'Branding',
+  'SEO',
+  'Digital Marketing',
   'Not Sure Yet',
 ];
 
 const contactDetails = [
   {
     label: 'Email',
-    value: 'contact@plexura.com',
-    href: 'mailto:contact@plexura.com',
+    value: 'daniel.velez@plexura.net',
+    href: 'mailto:daniel.velez@plexura.net',
   },
   {
     label: 'Phone',
-    value: '(801) 347-8072',
-    href: 'tel:+18013478072',
+    value: '(702) 779-3763',
+    href: 'tel:+17027793763',
   },
   {
-    label: 'Locations',
-    value: 'Las Vegas, NV · Salt Lake City, UT',
+    label: 'Service area',
+    value: 'Western U.S. · Remote nationwide',
   },
 ];
 

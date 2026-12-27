@@ -85,7 +85,7 @@ export default function CTA({ isMobile }) {
               </motion.a>
 
               <motion.a
-                href="tel:+18013478072"
+                href="tel:+17027793763"
                 className="group inline-flex w-fit items-center justify-center gap-1.5 rounded-full border-2 border-[#EA580C]/35 bg-white/70 px-4 py-2.5 text-xs font-semibold text-[#EA580C] backdrop-blur transition-colors hover:border-[#EA580C] hover:bg-[#EA580C]/5 sm:px-5 sm:py-3 sm:text-sm"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.98 }}

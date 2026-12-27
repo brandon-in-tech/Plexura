@@ -260,7 +260,7 @@ export default function Hero({ mobileMenuOpen }) {
             /
           </span>
 
-<span className="text-[#EA580C]">Las Vegas · Salt Lake City</span>
+<span className="text-[#EA580C]">Las Vegas · Salt Lake · Remote</span>
           <span  className="hidden sm:inline text-[#F4FAFB]/20">
             
           </span>

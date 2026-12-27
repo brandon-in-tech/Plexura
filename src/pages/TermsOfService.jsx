@@ -536,7 +536,7 @@ export default function TermsOfService() {
                     <div className="space-y-3">
                       <div className="border-l-4 border-gray-900 pl-6 py-2">
                         <h4 className="text-gray-900 font-semibold mb-2">1. Informal Resolution</h4>
-                        <p>First attempt to resolve the dispute informally by contacting us at <a href="mailto:legal@plexura.com" className="text-gray-900 underline underline-offset-2 hover:text-black">legal@plexura.com</a></p>
+                        <p>First attempt to resolve the dispute informally by contacting us at <a href="mailto:daniel.velez@plexura.net" className="text-gray-900 underline underline-offset-2 hover:text-black">daniel.velez@plexura.net</a></p>
                       </div>
                       <div className="border-l-4 border-gray-900 pl-6 py-2">
                         <h4 className="text-gray-900 font-semibold mb-2">2. Mediation</h4>
@@ -600,15 +600,15 @@ export default function TermsOfService() {
                   <div className="grid md:grid-cols-2 gap-6">
                     <div className="bg-white border border-gray-200 rounded-xl p-6">
                       <h4 className="text-gray-900 font-semibold mb-4">General Inquiries</h4>
-                      <a href="mailto:legal@plexura.com" className="text-gray-900 hover:text-gray-900 transition-colors text-lg">
-                        legal@plexura.com
+                      <a href="mailto:daniel.velez@plexura.net" className="text-gray-900 hover:text-gray-900 transition-colors text-lg">
+                        daniel.velez@plexura.net
                       </a>
                     </div>
 
                     <div className="bg-white border border-gray-200 rounded-xl p-6">
                       <h4 className="text-gray-900 font-semibold mb-4">Phone Support</h4>
-                      <a href="tel:+18013478072" className="text-gray-900 hover:text-gray-900 transition-colors text-lg">
-                        (801) 347-8072
+                      <a href="tel:+17027793763" className="text-gray-900 hover:text-gray-900 transition-colors text-lg">
+                        (702) 779-3763
                       </a>
                     </div>
 

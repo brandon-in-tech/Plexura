@@ -742,29 +742,29 @@ export default function Footer() {
               <li className="pf-contact-item">
                 <MapPin size={16} aria-hidden="true" />
                 <span>
-                  Las Vegas, Nevada
+                  Serving Las Vegas, Salt Lake City,
                   <br />
-                  Salt Lake City, Utah
+                  and remote clients nationwide
                 </span>
               </li>
 
               <li>
                 <a
                   className="pf-contact-item"
-                  href="mailto:contact@plexura.com"
+                  href="mailto:daniel.velez@plexura.net"
                 >
                   <Mail size={16} aria-hidden="true" />
-                  <span>contact@plexura.com</span>
+                  <span>daniel.velez@plexura.net</span>
                 </a>
               </li>
 
               <li>
                 <a
                   className="pf-contact-item"
-                  href="tel:+18013478072"
+                  href="tel:+17027793763"
                 >
                   <Phone size={16} aria-hidden="true" />
-                  <span>(801) 347-8072</span>
+                  <span>(702) 779-3763</span>
                 </a>
               </li>
             </ul>
