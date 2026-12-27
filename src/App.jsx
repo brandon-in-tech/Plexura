@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { useNavigationType } from 'react-router-dom';
 import { motion, useScroll, useSpring } from 'framer-motion';
 import { getIsMobile } from './components/ui';
 import Navbar from './sections/Navbar';
@@ -17,7 +18,9 @@ export default function App() {
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);  
   const [submitError, setSubmitError] = useState('');
-  const [isMobile, setIsMobile] = useState(getIsMobile);
+  // Starts as desktop to match the prerendered HTML, then corrects itself.
+  const [isMobile, setIsMobile] = useState(false);
+  const navigationType = useNavigationType();
   
   // Scroll hooks - only used on desktop
   const scrollData = useScroll();
@@ -27,6 +30,17 @@ export default function App() {
     if ('scrollRestoration' in window.history) {
       window.history.scrollRestoration = 'manual';
     }
+
+    // A direct link such as /#contact should open at that section.
+    const section =
+      navigationType === 'POP' && window.location.hash.length > 1
+        ? document.getElementById(window.location.hash.slice(1))
+        : null;
+    if (section) {
+      section.scrollIntoView({ behavior: 'instant', block: 'start' });
+      return;
+    }
+
     window.scrollTo(0, 0);
     document.documentElement.scrollTop = 0;
     document.body.scrollTop = 0;

@@ -272,7 +272,10 @@ export default function Hero({ mobileMenuOpen }) {
 
         {/* Heading and cube */}
         <div className="plexura-heading-group">
-          <h1 className="plexura-heading font-display font-extrabold tracking-tight text-[#F4FAFB]">
+          <h1
+            className="plexura-heading font-display font-extrabold tracking-tight text-[#F4FAFB]"
+            aria-label="Make It Work. Make it Brilliant!"
+          >
             <motion.span className="plexura-heading-line block">
               {'Make It Work.'.split('').map((char, i) => (
                 <motion.span

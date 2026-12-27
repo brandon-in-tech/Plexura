@@ -3,6 +3,10 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
+  define: {
+    // The footer starts with this year, then corrects itself in the browser.
+    __BUILD_YEAR__: new Date().getFullYear()
+  },
   server: {
     port: 3000,
     open: true

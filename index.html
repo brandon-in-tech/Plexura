@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Search engine metadata -->
+  <!-- Search engine metadata. The build writes each page's own version from src/seo/pages.js. -->
   <title>Las Vegas Web Design &amp; Development | Plexura</title>
   <meta name="description" content="Plexura is a remote web design, development, and IT consulting company for businesses in Las Vegas, Salt Lake City, and across the western U.S.">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -25,70 +25,6 @@
   <meta name="twitter:description" content="Websites, IT, cloud, networking, and AI help for businesses in Las Vegas, Salt Lake City, and across the western U.S. Remote nationwide.">
   <meta name="twitter:image" content="https://plexura.net/hero-desktop.png">
   <meta name="twitter:image:alt" content="Plexura web design and technology services">
-
-  <!-- Route-specific metadata for direct visits to existing React routes. -->
-  <script>
-    (() => {
-      const origin = 'https://plexura.net';
-      const pages = {
-        '/': {
-          title: 'Las Vegas Web Design & Development | Plexura',
-          description: 'Plexura is a remote web design, development, and IT consulting company for businesses in Las Vegas, Salt Lake City, and across the western U.S.'
-        },
-        '/services': {
-          title: 'Web Design, Development & IT Services | Plexura',
-          description: 'Explore Plexura’s custom web design, responsive website development, business integrations, IT consulting, networking, cloud, and AI services.'
-        },
-        '/privacy': {
-          title: 'Privacy Policy | Plexura',
-          description: 'Learn how Plexura collects, uses, and protects personal information.'
-        },
-        '/terms': {
-          title: 'Terms of Service | Plexura',
-          description: 'Read the terms governing Plexura’s website and professional technology services.'
-        }
-      };
-
-      function updateMetadata() {
-        const path = window.location.pathname.replace(/\/+$/, '') || '/';
-        const page = Object.prototype.hasOwnProperty.call(pages, path) ? pages[path] : null;
-        document.querySelector('link[rel="canonical"]')?.remove();
-        const robots = document.querySelector('meta[name="robots"]');
-        if (!page) {
-          document.title = 'Page Not Found | Plexura';
-          robots.content = 'noindex, follow';
-          return;
-        }
-
-        const url = origin + path;
-        robots.content = 'index, follow, max-image-preview:large';
-        document.title = page.title;
-        document.querySelector('meta[name="description"]').content = page.description;
-        for (const property of ['og:title', 'twitter:title']) {
-          document.querySelector(`meta[property="${property}"], meta[name="${property}"]`).content = page.title;
-        }
-        for (const property of ['og:description', 'twitter:description']) {
-          document.querySelector(`meta[property="${property}"], meta[name="${property}"]`).content = page.description;
-        }
-
-        const canonical = document.createElement('link');
-        canonical.rel = 'canonical';
-        canonical.href = url;
-        document.head.appendChild(canonical);
-
-        let ogUrl = document.querySelector('meta[property="og:url"]');
-        if (!ogUrl) {
-          ogUrl = document.createElement('meta');
-          ogUrl.setAttribute('property', 'og:url');
-          document.head.appendChild(ogUrl);
-        }
-        ogUrl.content = url;
-      }
-
-      updateMetadata();
-      window.addEventListener('popstate', updateMetadata);
-    })();
-  </script>
 
   <!-- Accurate business structured data -->
   <script type="application/ld+json">
@@ -343,6 +279,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <!-- Add the actual Google or Bing verification tags here if using HTML verification. -->
+
+  <!-- Without JavaScript, show the text that normally fades in. -->
+  <noscript><style>#root [style*="opacity:0"] { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
   <div id="root"></div>

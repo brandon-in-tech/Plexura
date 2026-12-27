@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   MapPin,
@@ -23,8 +23,10 @@ export default function Footer() {
   const navigate = useNavigate();
   const location = useLocation();
   const scrollTimer = useRef(null);
+  const [year, setYear] = useState(__BUILD_YEAR__);
 
   useEffect(() => {
+    setYear(new Date().getFullYear());
     return () => window.clearTimeout(scrollTimer.current);
   }, []);
 
@@ -782,7 +784,7 @@ export default function Footer() {
 
         <div className="pf-bottom">
           <p className="pf-copyright">
-            © {new Date().getFullYear()} Plexura. All rights reserved.
+            © {year} Plexura. All rights reserved.
           </p>
 
           <div className="pf-bottom-right">

@@ -33,6 +33,19 @@ React Router handles the following routes:
 /terms      Terms of service
 ```
 
+## Prerendering
+
+`npm run build` runs Vite, then `scripts/prerender.mjs`. The second step writes the real content of each page into its HTML file, so search engines and AI crawlers can read it without running JavaScript. In the browser, React attaches to that content.
+
+To add a page:
+
+1. Add its route in `src/AppRoutes.jsx`.
+2. Add its title and description in `src/seo/pages.js`.
+3. Add its address to `public/sitemap.xml`.
+4. On Render, add a rewrite rule from `/page` to `/page/index.html`. Without it, direct visits return "Not Found".
+
+Code that runs while a page is first drawn must not depend on the browser, such as the window size. Read those values in `useEffect`.
+
 The interface is divided into reusable React components and page-level components. Global styles are loaded through `src/index.css`, while Tailwind CSS provides responsive layout and utility classes throughout the JSX files.
 
 ## Animation System
@@ -64,10 +77,15 @@ Plexura/
 │   ├── pages/
 │   │   ├── PrivacyPolicy.jsx
 │   │   └── TermsOfService.jsx
+│   ├── seo/                 page titles, descriptions, and metadata
 │   ├── App.jsx
+│   ├── AppRoutes.jsx
 │   ├── services.jsx
 │   ├── main.jsx
+│   ├── entry-server.jsx     used only by the build
 │   └── index.css
+├── scripts/
+│   └── prerender.mjs
 ├── index.html
 ├── package.json
 ├── vite.config.js
