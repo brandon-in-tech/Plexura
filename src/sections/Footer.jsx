@@ -756,7 +756,7 @@ export default function Footer() {
                   href="mailto:daniel.velez@plexura.net"
                 >
                   <Mail size={16} aria-hidden="true" />
-                  <span>daniel.velez@plexura.net</span>
+                  <span>Account Executive: daniel.velez@plexura.net</span>
                 </a>
               </li>
 
